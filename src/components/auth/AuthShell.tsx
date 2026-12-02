@@ -26,7 +26,7 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
 
         <div className="relative max-w-md">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-white/45">
-            Oolay
+            VOLOUR
           </p>
           <h2 className="mt-4 text-4xl font-extrabold leading-[1.12] tracking-tight">
             Find your people.
@@ -59,7 +59,7 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
         </div>
 
         <p className="relative text-xs text-white/35">
-          © {new Date().getFullYear()} Oolay. Made for your circle.
+          © {new Date().getFullYear()} VOLOUR. Made for your circle.
         </p>
       </aside>
 

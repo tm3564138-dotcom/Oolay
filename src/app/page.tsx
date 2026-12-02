@@ -63,7 +63,7 @@ export default async function HomePage() {
             <span className="text-gradient">closer than ever.</span>
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            Oolay is a calm social space to share everyday moments with the people
+            VOLOUR is a calm social space to share everyday moments with the people
             who matter — no noise, no endless scroll.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -137,7 +137,7 @@ export default async function HomePage() {
       </main>
 
       <footer className="border-t border-line/70 py-8 text-center text-sm text-muted">
-        © {new Date().getFullYear()} Oolay
+        © {new Date().getFullYear()} VOLOUR
       </footer>
     </div>
   );

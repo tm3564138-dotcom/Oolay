@@ -10,11 +10,11 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Oolay — your circle, closer",
-    template: "%s · Oolay",
+    default: "VOLOUR — your circle, closer",
+    template: "%s · VOLOUR",
   },
   description:
-    "Oolay is a calm social space to share everyday moments with the people who matter.",
+    "VOLOUR is a calm social space to share everyday moments with the people who matter.",
 };
 
 export default function RootLayout({

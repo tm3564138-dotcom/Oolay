@@ -29,7 +29,7 @@ export function Logo({ tone = "dark", className = "" }: LogoProps) {
           tone === "light" ? "text-white" : "text-ink"
         }`}
       >
-        Oolay
+        VOLOUR
       </span>
     </span>
   );

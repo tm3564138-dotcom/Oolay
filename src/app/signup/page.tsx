@@ -16,13 +16,13 @@ export default async function SignUpPage() {
         Create your account
       </h1>
       <p className="mt-2 text-sm text-muted">
-        Join Oolay and start sharing with your circle.
+        Join VOLOUR and start sharing with your circle.
       </p>
 
       <SignUpForm />
 
       <p className="mt-6 text-sm text-muted">
-        Already on Oolay?{" "}
+        Already on VOLOUR?{" "}
         <Link href="/signin" className="font-semibold text-brand hover:text-ink">
           Sign in
         </Link>

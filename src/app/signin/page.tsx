@@ -20,7 +20,7 @@ export default async function SignInPage() {
       <SignInForm />
 
       <p className="mt-6 text-sm text-muted">
-        New to Oolay?{" "}
+        New to VOLOUR?{" "}
         <Link href="/signup" className="font-semibold text-brand hover:text-ink">
           Create an account
         </Link>

@@ -21,7 +21,7 @@ services:
     restart: on-failure
     working_dir: /workspace
     labels:
-      base44.project: Oolay
+      base44.project: VOLOUR
       base44.kind: web
       base44.port: "3000"
     ports:

@@ -1,4 +1,4 @@
-# Oolay — working notes
+# VOLOUR — working notes
 
 Social app built with Next.js (App Router) + TypeScript + Tailwind CSS v4 + Prisma/Postgres.
 

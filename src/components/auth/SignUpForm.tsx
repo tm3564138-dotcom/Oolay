@@ -185,7 +185,7 @@ export function SignUpForm() {
       </button>
 
       <p className="pt-1 text-center text-xs leading-relaxed text-muted">
-        By joining you agree to keep Oolay a kind place for everyone.
+        By joining you agree to keep VOLOUR a kind place for everyone.
       </p>
     </form>
   );
