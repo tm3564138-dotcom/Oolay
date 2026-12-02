@@ -37,3 +37,31 @@
   background-clip: text;
   color: transparent;
 }
+
+@utility app-bg {
+  background-color: #f3e6f1;
+  background-image: radial-gradient(
+      120% 80% at 8% 0%,
+      #f9d9e4 0%,
+      rgba(249, 217, 228, 0) 60%
+    ),
+    radial-gradient(
+      100% 70% at 92% 8%,
+      #ded9ff 0%,
+      rgba(222, 217, 255, 0) 55%
+    ),
+    radial-gradient(
+      90% 70% at 50% 100%,
+      #d5ecf9 0%,
+      rgba(213, 236, 249, 0) 60%
+    ),
+    linear-gradient(170deg, #f7dde7 0%, #e7dcfb 50%, #d9edf8 100%);
+}
+
+@utility glass {
+  background-color: rgba(255, 255, 255, 0.52);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 10px 30px rgba(72, 52, 120, 0.1);
+  backdrop-filter: blur(20px) saturate(1.25);
+  -webkit-backdrop-filter: blur(20px) saturate(1.25);
+}

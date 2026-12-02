@@ -13,7 +13,6 @@ export function SignOutButton() {
       await fetch("/api/auth/signout", { method: "POST" });
     } finally {
       router.replace("/signin");
-      router.refresh();
     }
   }
 
@@ -22,7 +21,7 @@ export function SignOutButton() {
       type="button"
       onClick={signOut}
       disabled={pending}
-      className="rounded-full border border-line px-3.5 py-1.5 text-sm font-semibold text-muted transition hover:border-ink/20 hover:text-ink disabled:opacity-50"
+      className="rounded-full border border-white/80 bg-white/65 px-4 py-2 text-xs font-bold text-ink/70 transition hover:bg-white disabled:opacity-50"
     >
       {pending ? "Signing out…" : "Sign out"}
     </button>
