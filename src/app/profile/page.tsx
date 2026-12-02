@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Avatar } from "@/components/Avatar";
 import { SignOutButton } from "@/components/SignOutButton";
@@ -74,6 +75,19 @@ export default async function ProfilePage() {
           </p>
         </div>
       </section>
+
+      <Link
+        href="/dashboard"
+        className="glass mt-4 flex items-center justify-between rounded-[22px] px-5 py-4 transition hover:bg-white/65"
+      >
+        <div>
+          <p className="text-sm font-bold">System console</p>
+          <p className="mt-0.5 text-xs text-muted">
+            Services, logs, health and network
+          </p>
+        </div>
+        <span className="text-ink/35">→</span>
+      </Link>
     </AppShell>
   );
 }

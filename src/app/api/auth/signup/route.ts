@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import bcrypt from "bcryptjs";
 import { Prisma } from "@prisma/client";
 import { createSession, publicUserSelect } from "@/lib/auth";
+import { logEvent } from "@/lib/events";
 import { prisma } from "@/lib/prisma";
 import { validateSignUp } from "@/lib/validation";
 
@@ -56,6 +57,7 @@ export async function POST(request: Request) {
     });
 
     await createSession(user.id);
+    await logEvent("info", "user.signup", `New account @${user.username}`);
 
     return NextResponse.json({ user }, { status: 201 });
   } catch (error) {

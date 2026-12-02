@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import bcrypt from "bcryptjs";
 import { createSession } from "@/lib/auth";
+import { logEvent } from "@/lib/events";
 import { prisma } from "@/lib/prisma";
 
 export async function POST(request: Request) {
@@ -34,6 +35,7 @@ export async function POST(request: Request) {
     : false;
 
   if (!user || !passwordMatches) {
+    await logEvent("warn", "user.signin_failed", "Failed sign-in attempt");
     return NextResponse.json(
       { message: "That email or username and password don't match." },
       { status: 401 },
@@ -41,6 +43,7 @@ export async function POST(request: Request) {
   }
 
   await createSession(user.id);
+  await logEvent("info", "user.signin", `@${user.username} signed in`);
 
   return NextResponse.json({
     user: {

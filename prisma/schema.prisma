@@ -19,3 +19,15 @@ model User {
 
   @@map("users")
 }
+
+model SystemEvent {
+  id        String   @id @default(cuid())
+  level     String   @default("info")
+  type      String
+  message   String
+  meta      Json?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@map("system_events")
+}

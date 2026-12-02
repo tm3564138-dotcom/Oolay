@@ -1,4 +1,5 @@
 import { cookies } from "next/headers";
+import { redirect } from "next/navigation";
 import { SignJWT, jwtVerify } from "jose";
 import { prisma } from "@/lib/prisma";
 
@@ -64,4 +65,10 @@ export async function getCurrentUser() {
     where: { id: userId },
     select: publicUserSelect,
   });
+}
+
+export async function requireUser() {
+  const user = await getCurrentUser();
+  if (!user) redirect("/signin");
+  return user;
 }

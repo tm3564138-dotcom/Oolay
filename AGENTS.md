@@ -38,6 +38,20 @@ docker compose -f docker-compose.base44.yml up -d --build
   `allowedDevOrigins` only when `BASE44_PREVIEW_MODE === "1"`, so dev assets and
   HMR work through the preview proxy. Without the flag the config is unchanged.
 
+## System console
+
+- `/dashboard`, `/services`, `/settings`, `/logs`, `/health-status`,
+  `/container-manager`, `/environment-variables`, `/network-overview` are
+  signed-in-only ops pages sharing `SystemShell`.
+- `src/lib/system.ts` collects the live snapshot (uptime, memory, CPU load,
+  DB latency/connections/size, env key presence). `/api/system/snapshot` and
+  `/api/system/logs` serve it to the polling views.
+- `SystemEvent` (table `system_events`) is the in-app event log; auth routes
+  write to it through `logEvent()`. It is not a substitute for `docker logs`.
+- Container lifecycle actions and env-var editing are intentionally disabled:
+  no Docker socket in the app container, and secret values must never be
+  read or written by the app.
+
 ## Checks
 
 ```sh
